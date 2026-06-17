@@ -1,0 +1,43 @@
+===== ENGLISH =====
+
+Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction. AI applications include expert systems, natural language processing, speech recognition, and machine vision.
+
+Machine learning is a subset of AI that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. It focuses on the development of computer programs that can access data and use it to learn for themselves.
+
+Deep learning is part of a broader family of machine learning methods based on artificial neural networks with representation learning. Learning can be supervised, semi-supervised or unsupervised.
+
+Natural Language Processing (NLP) is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human language, in particular how to program computers to process and analyze large amounts of natural language data.
+
+Vector databases store data as high-dimensional vectors and are optimized for similarity search. They are widely used in AI applications for semantic search, recommendation systems, and retrieval-augmented generation (RAG).
+
+Retrieval-Augmented Generation (RAG) is an AI framework that retrieves relevant information from a knowledge base before generating a response. It combines the power of retrieval systems with generative language models to produce accurate, grounded answers.
+
+===== ARABIC =====
+
+الذكاء الاصطناعي هو محاكاة عمليات الذكاء البشري بواسطة الآلات، وخاصة أنظمة الكمبيوتر. تشمل هذه العمليات التعلم والتفكير والتصحيح الذاتي. تطبيقات الذكاء الاصطناعي تشمل الأنظمة الخبيرة ومعالجة اللغة الطبيعية والتعرف على الكلام والرؤية الآلية.
+
+التعلم الآلي هو فرع من الذكاء الاصطناعي يوفر للأنظمة القدرة على التعلم التلقائي والتحسن من الخبرة دون أن تتم برمجتها بشكل صريح. يركز على تطوير برامج الكمبيوتر التي يمكنها الوصول إلى البيانات واستخدامها للتعلم بمفردها.
+
+معالجة اللغة الطبيعية هي مجال فرعي من اللغويات وعلوم الكمبيوتر والذكاء الاصطناعي يهتم بالتفاعلات بين الحواسيب واللغة البشرية. يهدف إلى تمكين الحواسيب من فهم النصوص والكلام البشري وتحليلها.
+
+قواعد البيانات المتجهية تخزن البيانات كمتجهات عالية الأبعاد وهي محسّنة للبحث عن التشابه. تُستخدم على نطاق واسع في تطبيقات الذكاء الاصطناعي للبحث الدلالي وأنظمة التوصية والتوليد المعزز بالاسترجاع.
+
+التوليد المعزز بالاسترجاع هو إطار عمل يجمع بين استرجاع المعلومات ذات الصلة من قاعدة المعرفة وتوليد الاستجابات. يجمع قوة أنظمة الاسترجاع مع نماذج اللغة التوليدية لإنتاج إجابات دقيقة ومؤسسة.
+
+الشبكات العصبية الاصطناعية هي نماذج حوسبية مستوحاة من الشبكات العصبية البيولوجية في الدماغ البشري. تتكون من طبقات من العقد أو الخلايا العصبية الاصطناعية المترابطة التي تعالج المعلومات.
+
+===== MALAY =====
+
+Kecerdasan buatan (AI) ialah simulasi proses kecerdasan manusia oleh mesin, terutamanya sistem komputer. Proses-proses ini termasuk pembelajaran, penaakulan, dan pembetulan diri. Aplikasi AI termasuk sistem pakar, pemprosesan bahasa semula jadi, pengecaman pertuturan, dan penglihatan mesin.
+
+Pembelajaran mesin adalah subset AI yang memberikan sistem keupayaan untuk belajar secara automatik dan bertambah baik daripada pengalaman tanpa diprogramkan secara eksplisit. Ia memberi tumpuan kepada pembangunan program komputer yang boleh mengakses data dan menggunakannya untuk belajar sendiri.
+
+Pembelajaran mendalam adalah sebahagian daripada keluarga kaedah pembelajaran mesin yang lebih luas berdasarkan rangkaian neural buatan dengan pembelajaran perwakilan. Pembelajaran boleh diselia, separuh diselia atau tidak diselia.
+
+Pemprosesan Bahasa Semula Jadi (NLP) ialah subbidang linguistik, sains komputer, dan kecerdasan buatan yang berkaitan dengan interaksi antara komputer dan bahasa manusia. Ia bertujuan untuk membolehkan komputer memahami dan menganalisis data bahasa semula jadi dalam jumlah yang besar.
+
+Pangkalan data vektor menyimpan data sebagai vektor berdimensi tinggi dan dioptimumkan untuk carian persamaan. Ia digunakan secara meluas dalam aplikasi AI untuk carian semantik, sistem cadangan, dan penjanaan yang ditambah dengan pengambilan semula.
+
+Penjanaan Bertambah Pengambilan Semula (RAG) ialah rangka kerja AI yang mengambil semula maklumat yang relevan daripada pangkalan pengetahuan sebelum menjana respons. Ia menggabungkan kuasa sistem pengambilan semula dengan model bahasa generatif untuk menghasilkan jawapan yang tepat dan berasas.
+
+Model bahasa besar (LLM) ialah model kecerdasan buatan yang dilatih pada set data teks yang besar. Ia boleh menjana teks seperti manusia, menjawab soalan, meringkaskan dokumen, menterjemah bahasa, dan melaksanakan banyak tugas bahasa yang lain.
