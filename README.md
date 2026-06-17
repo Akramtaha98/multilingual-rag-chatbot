@@ -1,6 +1,8 @@
 # 🌐 Multilingual RAG Chatbot
 
-A Retrieval-Augmented Generation (RAG) chatbot that answers questions in **English**, **Arabic (العربية)**, and **Malay (Bahasa Melayu)** using LangChain, FAISS, HuggingFace multilingual embeddings, and the Claude API.
+A Retrieval-Augmented Generation (RAG) chatbot that answers questions in **English**, **Arabic (العربية)**, and **Malay (Bahasa Melayu)** using LangChain, FAISS, HuggingFace multilingual embeddings, and the **Groq API (llama-3.3-70b)** — completely free to run.
+
+🔗 **Live Demo:** [https://akram98-multilingual-rag-chatbot.hf.space](https://akram98-multilingual-rag-chatbot.hf.space)
 
 ---
 
@@ -32,8 +34,8 @@ A Retrieval-Augmented Generation (RAG) chatbot that answers questions in **Engli
 │                                                                 │
 │   3. ConversationalRetrievalChain                               │
 │      ┌────────────────────┐   ┌──────────────────────────────┐  │
-│      │  ConversationBuffer│   │   ChatAnthropic              │  │
-│      │  Memory            │──▶│   claude-sonnet-4-6          │  │
+│      │  ConversationBuffer│   │   ChatGroq                   │  │
+│      │  Memory            │──▶│   llama-3.3-70b-versatile    │  │
 │      └────────────────────┘   └──────────────────────────────┘  │
 │                                                                 │
 │   4. Return answer + source_documents                           │
@@ -64,10 +66,10 @@ A Retrieval-Augmented Generation (RAG) chatbot that answers questions in **Engli
 ## Features
 
 - **Multilingual retrieval** — a single embedding model handles English, Arabic, and Malay in the same vector space
-- **Conversational memory** — `ConversationBufferMemory` keeps track of the dialogue across turns
-- **Source transparency** — every answer is shown alongside the exact passages retrieved from the knowledge base
-- **RTL support** — Arabic text is automatically rendered right-to-left in the Gradio UI
-- **Streaming-ready** — `ChatAnthropic` backend supports token streaming (enabled per-turn)
+- **Conversational memory** — keeps track of the dialogue across turns
+- **Source transparency** — every answer shows the exact passages retrieved from the knowledge base
+- **RTL support** — Arabic text is automatically rendered right-to-left in the UI
+- **100% free** — powered by Groq's free API (no credit card needed)
 
 ---
 
@@ -76,15 +78,15 @@ A Retrieval-Augmented Generation (RAG) chatbot that answers questions in **Engli
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/multilingual-rag-chatbot.git
+git clone https://github.com/Akram98/multilingual-rag-chatbot.git
 cd multilingual-rag-chatbot
 ```
 
 ### 2. Create and activate a virtual environment
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+python3 -m venv .venv
+source .venv/bin/activate
 ```
 
 ### 3. Install dependencies
@@ -99,10 +101,10 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-Edit `.env` and add your Anthropic API key:
+Edit `.env` and add your free Groq API key (get one at [console.groq.com](https://console.groq.com)):
 
 ```env
-ANTHROPIC_API_KEY=sk-ant-...
+GROQ_API_KEY=gsk_...
 ```
 
 ### 5. Build the FAISS index
@@ -110,7 +112,7 @@ ANTHROPIC_API_KEY=sk-ant-...
 Run once (or whenever you update documents in `data/`):
 
 ```bash
-python ingest.py
+python3 ingest.py
 ```
 
 Expected output:
@@ -124,7 +126,7 @@ FAISS index saved to faiss_index/
 ### 6. Launch the chatbot
 
 ```bash
-python app.py
+python3 app.py
 ```
 
 Open **http://localhost:7860** in your browser.
@@ -136,7 +138,7 @@ Open **http://localhost:7860** in your browser.
 ```
 multilingual-rag-chatbot/
 ├── app.py               # Gradio Blocks UI (chat + sources panel + RTL)
-├── rag_pipeline.py      # ConversationalRetrievalChain + Claude backend
+├── rag_pipeline.py      # ConversationalRetrievalChain + Groq backend
 ├── ingest.py            # Document loading, chunking, embedding, FAISS save
 ├── data/
 │   └── sample_docs.txt  # Knowledge base (English, Arabic, Malay)
@@ -180,7 +182,7 @@ multilingual-rag-chatbot/
 
 | Component | Library / Model |
 |---|---|
-| LLM | `claude-sonnet-4-6` via `langchain-anthropic` |
+| LLM | `llama-3.3-70b-versatile` via Groq (free) |
 | Embeddings | `paraphrase-multilingual-MiniLM-L12-v2` (HuggingFace) |
 | Vector store | FAISS (CPU) |
 | RAG chain | LangChain `ConversationalRetrievalChain` |
@@ -192,8 +194,8 @@ multilingual-rag-chatbot/
 ## Adding Your Own Documents
 
 1. Place `.txt` files in the `data/` directory.
-2. Re-run `python ingest.py` to rebuild the index.
-3. Restart `python app.py`.
+2. Re-run `python3 ingest.py` to rebuild the index.
+3. Restart `python3 app.py`.
 
 The chunker uses `RecursiveCharacterTextSplitter` with Arabic-aware separators (`،`), so mixed-language documents work out of the box.
 
@@ -201,24 +203,4 @@ The chunker uses `RecursiveCharacterTextSplitter` with Arabic-aware separators (
 
 ## License
 
-MIT License
-
-Copyright (c) 2024
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+MIT License — free to use, modify, and distribute.
